@@ -43,5 +43,5 @@ pattern = "yash.loc.cc"
 custom_domain = true
 
 [vars]
-domain = ["yash.loc.cc"]
+domain = ["yash.loc.cc", "asdfyash1.cv"]
 admin = "admin@yash.loc.cc"
