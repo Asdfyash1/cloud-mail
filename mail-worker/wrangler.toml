@@ -42,6 +42,10 @@ new_sqlite_classes = ["MailHub"]
 pattern = "yash.loc.cc"
 custom_domain = true
 
+[[routes]]
+pattern = "asdfyash1.cv"
+custom_domain = true
+
 [vars]
 domain = ["yash.loc.cc", "asdfyash1.cv"]
 admin = "admin@yash.loc.cc"
